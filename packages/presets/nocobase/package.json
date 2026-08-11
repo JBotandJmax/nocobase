@@ -33,7 +33,7 @@
     "@nocobase/plugin-calendar": "2.0.61",
     "@nocobase/plugin-client": "2.0.61",
     "@nocobase/plugin-collection-fdw": "2.0.61",
-    "@nocobase/plugin-collection-sql": "2.0.61",
+    "@nocobase/plugin-collection-sql": "2.0.62",
     "@nocobase/plugin-collection-tree": "2.0.61",
     "@nocobase/plugin-comments": "2.0.61",
     "@nocobase/plugin-custom-variables": "2.0.61",
